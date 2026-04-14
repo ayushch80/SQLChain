@@ -1,0 +1,39 @@
+# Go build artifacts
+bin/
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Coverage
+coverage.out
+*.coverprofile
+
+# Go workspace/cache files created locally
+.cache/
+
+# Environment and local config
+.env
+.env.*
+*.local
+
+# Database / dump artifacts
+*.sql.tmp
+*.dump
+*.bak
+
+# IDE/editor files
+.idea/
+.vscode/
+.codex/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
